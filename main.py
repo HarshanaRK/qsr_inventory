@@ -44,7 +44,8 @@ def main():
     except Exception as error:
 
         logger.exception(
-            "Unexpected application error counted: %s", 
+
+            "Unexpected application error counted and occurred : %s", 
             error
         )
 
