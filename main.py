@@ -44,7 +44,7 @@ def main():
     except Exception as error:
 
         logger.exception(
-            "Unexpected application error: %s", 
+            "Unexpected application error occurred : %s", 
             error
         )
 
