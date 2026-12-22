@@ -1,0 +1,10 @@
+[33maf0d9fc[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature/inventory-management[m[33m)[m updated inventory management
+[33m8a480d2[m[33m ([m[1;31morigin/main[m[33m, [m[1;32mmain[m[33m)[m initial commit
+[33mce4b731[m initial commit
+[33m24c765f[m merge inventory-management and stock-management
+[33md3b58a1[m[33m ([m[1;31morigin/feature/inventory-management[m[33m)[m resolved merge conflict
+[33m1c41798[m[33m ([m[1;31morigin/feature/stock-management[m[33m)[m updated the source file for stock -management
+[33m6ac738f[m  updated the logger info fir calculate inventory
+[33mf46566d[m inventory module changed/modified
+[33m6c1f5d0[m modified .gitignore file
+[33m6918f44[m[33m ([m[1;31morigin/feature/stock-reporting[m[33m)[m Initial commit: QSR Management System

@@ -1,0 +1,10 @@
+transaction_id,date,item,type,quantity
+T001,2026-12-12,Burger,IN,50
+T002,2026-12-12,Burger,OUT,30
+T003,2026-12-12,Burger,OUT,5
+T003,2026-12-12,Burger,OUT,5
+T004,2026-12-12,Pizza,IN,20
+T005,2026-12-12,Pizza,OUT,15
+T006,2026-12-12,Pizza,OUT,2
+T007,2026-12-12,Pizza,OUT,3
+T008,2026-12-12,Sandwich,OUT,10
